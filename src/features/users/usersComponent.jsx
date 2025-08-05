@@ -31,10 +31,10 @@ if (!newUser.email.trim()) {
   return;
 }
    
-if (!newUser.email.includes("@")) {
-  alert("Please give a proper email including @");
-  return;
-}
+// if (!newUser.email.includes("@")) {
+//   alert("Please give a proper email including @");
+//   return;
+// }
 
 
 
